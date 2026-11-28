@@ -1,0 +1,142 @@
+# run folder, SCF steps, total energy (Hartree), code
+0224_srtco3_master_vs_rule/original_master_r1                       86     -318.198543587764163   master
+0224_srtco3_master_vs_rule/original_master_r2                       67     -318.198542837787215   master
+0224_srtco3_master_vs_rule/original_master_r3                      155     -318.198543578300189   master
+0224_srtco3_master_vs_rule/original_rule_r1                         19     -318.198543535510112   master + density-gradient change of this PR
+0224_srtco3_master_vs_rule/original_rule_r2                         19     -318.198543535511817   master + density-gradient change of this PR
+0224_srtco3_master_vs_rule/original_rule_r3                         19     -318.198543535510737   master + density-gradient change of this PR
+0224_srtco3_master_vs_rule/shifted_master_r1                        19     -318.198527884989119   master
+0224_srtco3_master_vs_rule/shifted_master_r2                        19     -318.198527884990142   master
+0224_srtco3_master_vs_rule/shifted_master_r3                        19     -318.198527884989915   master
+0224_srtco3_master_vs_rule/shifted_rule_r1                          19     -318.198527884990483   master + density-gradient change of this PR
+0224_srtco3_master_vs_rule/shifted_rule_r2                          19     -318.198527884989858   master + density-gradient change of this PR
+0224_srtco3_master_vs_rule/shifted_rule_r3                          19     -318.198527884989119   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_s0224_master                    20     -318.198528690526075   master
+0226_srtco3_shift_cutoff_scan/c0600_s0224_rule                      20     -318.198528690525450   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_t0.00_master                    20     -318.198529874430392   master
+0226_srtco3_shift_cutoff_scan/c0600_t0.00_rule                      20     -318.198529874430335   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_t0.10_master                    20     -318.198528770687858   master
+0226_srtco3_shift_cutoff_scan/c0600_t0.10_rule                      20     -318.198528770688085   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_t0.20_master                    20     -318.198527496690758   master
+0226_srtco3_shift_cutoff_scan/c0600_t0.20_rule                      20     -318.198527496690645   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_t0.30_master                    20     -318.198527875657419   master
+0226_srtco3_shift_cutoff_scan/c0600_t0.30_rule                      20     -318.198527875657135   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_t0.40_master                    20     -318.198535940650856   master
+0226_srtco3_shift_cutoff_scan/c0600_t0.40_rule                      20     -318.198535940651027   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_t0.50_master                    34     -318.198551897385016   master
+0226_srtco3_shift_cutoff_scan/c0600_t0.50_rule                      20     -318.198552946426332   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_t0.60_master                    20     -318.198535951810584   master
+0226_srtco3_shift_cutoff_scan/c0600_t0.60_rule                      20     -318.198535951810641   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_t0.70_master                    20     -318.198527855237046   master
+0226_srtco3_shift_cutoff_scan/c0600_t0.70_rule                      20     -318.198527855237387   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_t0.80_master                    19     -318.198527672058219   master
+0226_srtco3_shift_cutoff_scan/c0600_t0.80_rule                      19     -318.198527672059186   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_t0.90_master                    20     -318.198528743646477   master
+0226_srtco3_shift_cutoff_scan/c0600_t0.90_rule                      20     -318.198528743646477   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0600_t1.00_master                    20     -318.198529898301956   master
+0226_srtco3_shift_cutoff_scan/c0600_t1.00_rule                      20     -318.198529898302411   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_s0224_master                    19     -318.198527884989744   master
+0226_srtco3_shift_cutoff_scan/c0800_s0224_rule                      19     -318.198527884989574   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_t0.00_master                    78     -318.198544073814048   master
+0226_srtco3_shift_cutoff_scan/c0800_t0.00_rule                      19     -318.198543535510112   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_t0.10_master                    19     -318.198531098525393   master
+0226_srtco3_shift_cutoff_scan/c0800_t0.10_rule                      19     -318.198531098525621   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_t0.20_master                    19     -318.198523487813645   master
+0226_srtco3_shift_cutoff_scan/c0800_t0.20_rule                      19     -318.198523487813986   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_t0.30_master                    19     -318.198523491048547   master
+0226_srtco3_shift_cutoff_scan/c0800_t0.30_rule                      19     -318.198523491047411   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_t0.40_master                    19     -318.198529704945315   master
+0226_srtco3_shift_cutoff_scan/c0800_t0.40_rule                      19     -318.198529704947134   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_t0.50_master                    19     -318.198534381325089   master
+0226_srtco3_shift_cutoff_scan/c0800_t0.50_rule                      19     -318.198534381325146   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_t0.60_master                    19     -318.198529704133421   master
+0226_srtco3_shift_cutoff_scan/c0800_t0.60_rule                      19     -318.198529704133421   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_t0.70_master                    19     -318.198523487644763   master
+0226_srtco3_shift_cutoff_scan/c0800_t0.70_rule                      19     -318.198523487644252   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_t0.80_master                    19     -318.198523483103827   master
+0226_srtco3_shift_cutoff_scan/c0800_t0.80_rule                      19     -318.198523483104623   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_t0.90_master                    19     -318.198531092627036   master
+0226_srtco3_shift_cutoff_scan/c0800_t0.90_rule                      19     -318.198531092625615   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c0800_t1.00_master                    23     -318.198544352098963   master
+0226_srtco3_shift_cutoff_scan/c0800_t1.00_rule                      19     -318.198543527744903   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_s0224_master                    19     -318.198529431038935   master
+0226_srtco3_shift_cutoff_scan/c1000_s0224_rule                      19     -318.198529431038196   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_t0.00_master                    25     -318.198542779724619   master
+0226_srtco3_shift_cutoff_scan/c1000_t0.00_rule                      19     -318.198544246484005   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_t0.10_master                    19     -318.198533358339660   master
+0226_srtco3_shift_cutoff_scan/c1000_t0.10_rule                      19     -318.198533358340114   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_t0.20_master                    19     -318.198524266918014   master
+0226_srtco3_shift_cutoff_scan/c1000_t0.20_rule                      19     -318.198524266918355   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_t0.30_master                    19     -318.198523805916977   master
+0226_srtco3_shift_cutoff_scan/c1000_t0.30_rule                      19     -318.198523805914817   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_t0.40_master                    19     -318.198523967317044   master
+0226_srtco3_shift_cutoff_scan/c1000_t0.40_rule                      19     -318.198523967317669   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_t0.50_master                    19     -318.198523138694384   master
+0226_srtco3_shift_cutoff_scan/c1000_t0.50_rule                      19     -318.198523138694782   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_t0.60_master                    19     -318.198523967393896   master
+0226_srtco3_shift_cutoff_scan/c1000_t0.60_rule                      19     -318.198523967392589   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_t0.70_master                    19     -318.198523806857565   master
+0226_srtco3_shift_cutoff_scan/c1000_t0.70_rule                      19     -318.198523806856883   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_t0.80_master                    19     -318.198524267082917   master
+0226_srtco3_shift_cutoff_scan/c1000_t0.80_rule                      19     -318.198524267081211   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_t0.90_master                    19     -318.198533358268890   master
+0226_srtco3_shift_cutoff_scan/c1000_t0.90_rule                      19     -318.198533358268776   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1000_t1.00_master                    38     -318.198542348760611   master
+0226_srtco3_shift_cutoff_scan/c1000_t1.00_rule                      19     -318.198544246759070   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_s0224_master                    19     -318.198528281131416   master
+0226_srtco3_shift_cutoff_scan/c1200_s0224_rule                      19     -318.198528281131246   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_t0.00_master                    29     -318.198538899734729   master
+0226_srtco3_shift_cutoff_scan/c1200_t0.00_rule                      19     -318.198538800515280   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_t0.10_master                    19     -318.198531842394971   master
+0226_srtco3_shift_cutoff_scan/c1200_t0.10_rule                      19     -318.198531842393947   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_t0.20_master                    19     -318.198525909000864   master
+0226_srtco3_shift_cutoff_scan/c1200_t0.20_rule                      19     -318.198525909000409   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_t0.30_master                    19     -318.198525505539351   master
+0226_srtco3_shift_cutoff_scan/c1200_t0.30_rule                      19     -318.198525505538157   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_t0.40_master                    19     -318.198523978533331   master
+0226_srtco3_shift_cutoff_scan/c1200_t0.40_rule                      19     -318.198523978533444   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_t0.50_master                    19     -318.198522116475431   master
+0226_srtco3_shift_cutoff_scan/c1200_t0.50_rule                      19     -318.198522116476340   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_t0.60_master                    19     -318.198523978632466   master
+0226_srtco3_shift_cutoff_scan/c1200_t0.60_rule                      19     -318.198523978631954   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_t0.70_master                    19     -318.198525505721705   master
+0226_srtco3_shift_cutoff_scan/c1200_t0.70_rule                      19     -318.198525505720113   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_t0.80_master                    19     -318.198525909262059   master
+0226_srtco3_shift_cutoff_scan/c1200_t0.80_rule                      19     -318.198525909261605   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_t0.90_master                    19     -318.198531842713351   master
+0226_srtco3_shift_cutoff_scan/c1200_t0.90_rule                      19     -318.198531842714146   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1200_t1.00_master                   106     -318.198538545329598   master
+0226_srtco3_shift_cutoff_scan/c1200_t1.00_rule                      19     -318.198538800877088   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1600_s0224_master                    20     -318.198526960457514   master
+0226_srtco3_shift_cutoff_scan/c1600_s0224_rule                      20     -318.198526960457514   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1600_t0.00_master                    20     -318.198527530806928   master
+0226_srtco3_shift_cutoff_scan/c1600_t0.00_rule                      20     -318.198527530806246   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1600_t0.25_master                    20     -318.198526569944136   master
+0226_srtco3_shift_cutoff_scan/c1600_t0.25_rule                      20     -318.198526569944534   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1600_t0.50_master                    20     -318.198527551081497   master
+0226_srtco3_shift_cutoff_scan/c1600_t0.50_rule                      20     -318.198527551082066   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1600_t0.75_master                    20     -318.198526570649051   master
+0226_srtco3_shift_cutoff_scan/c1600_t0.75_rule                      20     -318.198526570648482   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1600_t1.00_master                    20     -318.198527525219390   master
+0226_srtco3_shift_cutoff_scan/c1600_t1.00_rule                      20     -318.198527525218935   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1800_t0.00_rule                      20     -318.198530762911560   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1800_t0.25_rule                      20     -318.198526470621175   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c1800_t0.50_rule                      20     -318.198525655988021   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c2000_s0224_master                    19     -318.198527135521999   master
+0226_srtco3_shift_cutoff_scan/c2000_s0224_rule                      19     -318.198527135521601   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c2000_t0.00_master                    47     -318.198529186324208   master
+0226_srtco3_shift_cutoff_scan/c2000_t0.00_rule                      19     -318.198529226124322   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c2000_t0.25_master                    19     -318.198526871781155   master
+0226_srtco3_shift_cutoff_scan/c2000_t0.25_rule                      19     -318.198526871781382   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c2000_t0.50_master                    19     -318.198526405384257   master
+0226_srtco3_shift_cutoff_scan/c2000_t0.50_rule                      19     -318.198526405382609   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c2000_t0.75_master                    19     -318.198526871943272   master
+0226_srtco3_shift_cutoff_scan/c2000_t0.75_rule                      19     -318.198526871942533   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c2000_t1.00_master                    85     -318.198528918973011   master
+0226_srtco3_shift_cutoff_scan/c2000_t1.00_rule                      19     -318.198529226314804   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c2400_t0.00_rule                      19     -318.198528270117379   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c2400_t0.25_rule                      19     -318.198527076928087   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c2400_t0.50_rule                      19     -318.198526847159997   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c3200_t0.00_rule                      19     -318.198527909882159   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c3200_t0.25_rule                      19     -318.198527085283160   master + density-gradient change of this PR
+0226_srtco3_shift_cutoff_scan/c3200_t0.50_rule                      19     -318.198526924363193   master + density-gradient change of this PR
