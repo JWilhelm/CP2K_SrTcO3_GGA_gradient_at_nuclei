@@ -7,6 +7,8 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
 from matplotlib.ticker import MultipleLocator
 
 HARTREE_IN_MEV = 27211.386245988
@@ -75,6 +77,10 @@ for ax, label in zip(axes, "abc"):
             ax.axvspan(dz - 1.0, dz + 1.0, color="tab:red", alpha=0.12, lw=0)
     ax.text(0.015, 0.95, f"({label})", transform=ax.transAxes, va="top", ha="left", fontweight="bold",
             bbox=dict(facecolor="white", edgecolor="none", pad=1))
+axes[2].legend(handles=[
+    Patch(facecolor="tab:red", alpha=0.12, label=r"PR sets $\nabla\rho = 0$ at the grid point next to O" "\n" r"(O nucleus less than 5 mÅ from a grid point)"),
+    Line2D([], [], color="0.4", ls=":", lw=1.2, label="O nucleus exactly on a grid point")],
+    loc="lower right", **legend_style)
 fig.tight_layout()
 fig.savefig(sys.argv[2])
 fig.savefig(sys.argv[2].replace(".pdf", ".png"), dpi=200)
