@@ -21,3 +21,10 @@ Every run folder contains the input `run.inp` and the output `run.out`. The `.sb
 ## Basis set and pseudopotential files
 
 `BASIS_MOLOPT_UZH` and `POTENTIAL_UZH` from the CP2K data directory (`cp2k/data`).
+
+## `h2o_rigid_translation`
+
+H2O of `docs/getting-started/h2o.inp` (PBE, DZVP-MOLOPT-GTH, 10 Å cell) translated rigidly along z in 16 steps of h/16,
+h = π bohr / sqrt(CUTOFF/Ry), at CUTOFF 600 and 400 Ry, with CP2K master e70887f5ca and this PR (`make_inputs.py`).
+`results.txt`: total energy, SCF steps, number of grid points with ∇ρ set to zero, force on O and sum of forces (meV/Å).
+`fig_translation_600Ry.png`: energy and sum of forces against the displacement at 600 Ry (`plot_translation.py`).
