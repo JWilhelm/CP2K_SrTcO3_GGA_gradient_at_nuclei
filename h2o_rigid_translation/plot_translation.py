@@ -17,7 +17,7 @@ HE_ZILONG_E_MINUS_E_AVG_IN_MEV = [-0.7889, -0.6841, -0.4601, -0.1634, 0.1578, 0.
 
 rows = [line.split() for line in open(sys.argv[1]) if line[0].isdigit() and line.split()[0] == "600"]
 series = {}
-for binary in ("master", "pr6"):
+for binary in ("master", "PR"):
     selected = sorted((int(r[2]), r) for r in rows if r[1] == binary)
     energies = [float(r[3]) for _, r in selected]
     e_avg = sum(energies) / len(energies)
@@ -33,7 +33,7 @@ plt.rcParams.update({"font.family": "Liberation Sans", "font.size": 10, "mathtex
                      "mathtext.it": "Liberation Sans:italic", "mathtext.rm": "Liberation Sans"})
 legend_style = dict(frameon=True, fancybox=False, edgecolor="black", facecolor="white", framealpha=1)
 fig, axes = plt.subplots(3, 1, figsize=(6.5, 7.5), sharex=True)
-master, pr = series["master"], series["pr6"]
+master, pr = series["master"], series["PR"]
 
 ax = axes[0]
 ax.plot(master["dz"], master["e"], "o-", color="black", label="master")
